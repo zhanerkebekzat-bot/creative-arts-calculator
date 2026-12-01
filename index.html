@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Creative Arts фотопортфолиосы және тауар бағасын есептеу құралы">
+  <title>Creative Arts | Портфолио және калькулятор</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="header">
+    <a class="logo" href="#home">CREATIVE ARTS</a>
+    <nav>
+      <a href="#gallery">Галерея</a>
+      <a href="#prices">Бағалар</a>
+      <a href="#services">Қызметтер</a>
+      <a href="#calculator">Калькулятор</a>
+      <a href="#contact">Байланыс</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div class="hero-content">
+        <p class="eyebrow">PHOTOGRAPHY PORTFOLIO & SMART TOOLS</p>
+        <h1>Әр сәт – ерекше тарих</h1>
+        <p>Ең әдемі естеліктеріңізді өнерге айналдырамыз. Қызметтерді қарап, тауар бағасын онлайн есептеңіз.</p>
+        <div class="hero-actions">
+          <a class="button" href="#gallery">Портфолионы көру</a>
+          <a class="button button-outline" href="#calculator">Калькуляторды ашу</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" class="section">
+      <p class="eyebrow">БІЗДІҢ ЖҰМЫСТАР</p>
+      <h2>Фото галереясы</h2>
+      <p class="section-intro">Әр кадрда — сезім, сұлулық және есте қалар сәт.</p>
+      <div class="gallery">
+        <figure><img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?w=800" alt="Портреттік фотосурет"><figcaption>Портрет</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1519741497674-611481863552?w=800" alt="Үйлену тойының фотосуреті"><figcaption>Ерекше күн</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1470252649378-9c29740c9fa8?w=800" alt="Табиғат көрінісі"><figcaption>Табиғат</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1517841905240-472988babdf9?w=800" alt="Әйел портреті"><figcaption>Портреттік стиль</figcaption></figure>
+        <figure><img src="https://images.unsplash.com/photo-1522673607200-164d1b6ce486?w=800" alt="Жұптың фотосуреті"><figcaption>Love Story</figcaption></figure>
+      </div>
+    </section>
+
+    <section id="prices" class="section section-alt">
+      <p class="eyebrow">БАҒАЛАР</p>
+      <h2>Қызмет бағалары</h2>
+      <p class="section-intro">Өзіңізге ұнайтын түсірілім түрін таңдаңыз.</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>Қызмет түрі</th><th>Ұзақтығы</th><th>Бағасы</th></tr></thead>
+          <tbody>
+            <tr><td>Портреттік түсірілім</td><td>1 сағат</td><td>15 000 ₸</td></tr>
+            <tr><td>Love Story</td><td>2 сағат</td><td>25 000 ₸</td></tr>
+            <tr><td>Отбасылық түсірілім</td><td>1,5 сағат</td><td>20 000 ₸</td></tr>
+            <tr><td>Табиғат аясында</td><td>1 сағат</td><td>18 000 ₸</td></tr>
+            <tr><td>Мерекелік түсірілім</td><td>3 сағат</td><td>40 000 ₸</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="note">* Бағалар оқу жобасына арналған үлгі ретінде берілген.</p>
+    </section>
+
+    <section id="services" class="section">
+      <p class="eyebrow">БІЗДІҢ ҚЫЗМЕТТЕР</p>
+      <h2>Түсірілім түрлері</h2>
+      <p class="section-intro">Әрбір сәттің өзіндік әдемілігі бар.</p>
+      <div class="services">
+        <article class="service-card"><span>📸</span><h3>Портрет</h3><p>Жеке және кәсіби фотосуреттер.</p></article>
+        <article class="service-card"><span>♡</span><h3>Love Story</h3><p>Махаббатқа толы ерекше сәттер.</p></article>
+        <article class="service-card"><span>⌂</span><h3>Отбасылық</h3><p>Жылы отбасылық естеліктер.</p></article>
+        <article class="service-card"><span>✿</span><h3>Табиғат</h3><p>Табиғат аясындағы әдемі кадрлар.</p></article>
+        <article class="service-card"><span>✧</span><h3>Мерекелік</h3><p>Той, туған күн және іс-шаралар.</p></article>
+      </div>
+    </section>
+
+    <section id="calculator" class="section section-alt">
+      <p class="eyebrow">PYTHON ЖОБАСЫНЫҢ WEB НҰСҚАСЫ</p>
+      <h2>Тауар бағасын есептеу</h2>
+      <p class="section-intro">Бағаны, санын және жеңілдік пайызын енгізіңіз. Есептеу автоматты түрде орындалады.</p>
+      <div class="calculator">
+        <label>Тауар бағасы (₸)<input type="number" id="productPrice" min="0" step="0.01" placeholder="Мысалы: 1000"></label>
+        <label>Тауар саны<input type="number" id="productQuantity" min="1" step="1" placeholder="Мысалы: 2"></label>
+        <label>Жеңілдік (%)<input type="number" id="productDiscount" min="0" max="100" step="0.1" value="0"></label>
+        <div class="calc-actions">
+          <button class="button" id="calculateBtn" type="button">Есептеу</button>
+          <button class="button button-light" id="clearBtn" type="button">Тазалау</button>
+        </div>
+        <div class="results" aria-live="polite">
+          <p>Жалпы сома: <strong id="subtotal">—</strong></p>
+          <p>Жеңілдік: <strong id="discountAmount">—</strong></p>
+          <p class="final-result">Төленетін сома: <strong id="finalTotal">—</strong></p>
+          <p class="error" id="calcError" role="alert"></p>
+        </div>
+        <p class="note">Есептеу формуласы: баға × саны − жеңілдік.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="section">
+      <p class="eyebrow">БАЙЛАНЫС</p>
+      <h2>Өтініш қалдыру</h2>
+      <p class="section-intro">Формаға мәліметтеріңізді енгізіңіз.</p>
+      <form id="bookingForm" class="booking-form">
+        <label>Аты-жөніңіз<input type="text" id="name" placeholder="Аты-жөніңіз" required></label>
+        <label>Телефон нөміріңіз<input type="tel" id="phone" placeholder="+7 700 000 00 00" required></label>
+        <label>Түсірілім түрі
+          <select id="type" required>
+            <option value="">Таңдаңыз</option>
+            <option>Портрет</option><option>Love Story</option>
+            <option>Отбасылық</option><option>Табиғат</option><option>Мерекелік</option>
+          </select>
+        </label>
+        <label>Қалаған күніңіз<input type="date" id="date" required></label>
+        <label>Қосымша ақпарат<textarea id="details" rows="4" placeholder="Өз қалауыңызды жазыңыз..."></textarea></label>
+        <button class="button submit-button" type="submit">Өтініш жіберу</button>
+        <p id="message" role="status" aria-live="polite"></p>
+      </form>
+      <p class="note">Ескерту: бұл демо-форма. Өтініш серверге жіберілмейді, растау экранда көрсетіледі.</p>
+    </section>
+  </main>
+
+  <footer>
+    <a class="logo footer-logo" href="#home">CREATIVE ARTS</a>
+    <p>Photography Portfolio & Product Calculator · © 2026</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
